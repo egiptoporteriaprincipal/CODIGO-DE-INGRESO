@@ -1,0 +1,6 @@
+{
+  "name": "Generador de Cédula Kikes",
+  "description": "Generador de código de barras para cédula",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
